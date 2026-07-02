@@ -1,4 +1,4 @@
-﻿# ============================================================
+# ============================================================
 # Cell GPNMB CAR-T Matters Arising project
 # Step 06E:
 #   Figure 1 compact no-y-title revision (v3)

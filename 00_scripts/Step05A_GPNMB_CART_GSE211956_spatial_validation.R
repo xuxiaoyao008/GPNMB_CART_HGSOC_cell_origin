@@ -1,4 +1,4 @@
-﻿# ============================================================
+# ============================================================
 # Cell GPNMB CAR-T Matters Arising project
 # Step 05A:
 #   Spatial validation in HGSOC using GSE211956 Visium
