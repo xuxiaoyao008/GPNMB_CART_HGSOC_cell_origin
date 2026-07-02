@@ -232,13 +232,13 @@ sens <- step02b_ranked %>%
 
 # Representative definitions for main figure
 rep_names <- c(
-  "Max arm |z|鈮?.5",
+  "Max arm |z|>=1.5",
   "HGSOC top 40% burden",
   "HGSOC top 20% burden",
   "HGSOC top 10% burden",
-  "Normal q80 + arms鈮?",
-  "Normal q90 + arms鈮?",
-  "Normal q95 + arms鈮?"
+  "Normal q80 + arms>=1",
+  "Normal q90 + arms>=2",
+  "Normal q95 + arms>=3"
 )
 
 sens_main <- sens %>%
@@ -364,10 +364,10 @@ pD <- ggplot(sp_cor, aes(x = median_spearman_rho, y = program)) +
     subtitle = paste0(
       "Top program: ",
       get_col(step05_go, "top_GPNMB_correlated_program"),
-      "; median 蟻 = ",
+      "; median rho = ",
       round(as.numeric(get_col(step05_go, "top_GPNMB_correlated_program_median_rho")), 3)
     ),
-    x = "Median Spearman 蟻 across Visium samples",
+    x = "Median Spearman rho across Visium samples",
     y = NULL
   ) +
   theme_cell(11)

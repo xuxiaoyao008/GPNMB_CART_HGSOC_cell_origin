@@ -158,7 +158,7 @@ for (q in normal_quantiles) {
     definition_list[[def_name]] <- list(
       definition_type = "normal_reference_quantile",
       definition_name = def_name,
-      display_name = paste0("Normal q", round(q * 100), " + arms鈮?, narm),
+      display_name = paste0("Normal q", round(q * 100), " + arms>=", narm),
       burden_threshold = threshold,
       altered_arm_cutoff = narm,
       top_fraction = NA_real_,
@@ -193,7 +193,7 @@ for (mz in max_z_cutoffs) {
   definition_list[[def_name]] <- list(
     definition_type = "max_arm_z",
     definition_name = def_name,
-    display_name = paste0("Max arm |z|鈮?, mz),
+    display_name = paste0("Max arm |z|>=", mz),
     burden_threshold = NA_real_,
     altered_arm_cutoff = NA_real_,
     top_fraction = NA_real_,

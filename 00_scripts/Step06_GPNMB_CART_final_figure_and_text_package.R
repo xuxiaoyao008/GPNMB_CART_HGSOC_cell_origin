@@ -405,7 +405,7 @@ pTAM <- ggplot(tam_plot, aes(x = delta_pos_minus_neg, y = gene)) +
   geom_col(width = 0.72, fill = "#2A9D8F") +
   labs(
     title = "GPNMB-positive TAM phenotype in GSE184880",
-    x = "Mean expression difference: GPNMB+ TAM minus GPNMB鈭?TAM",
+    x = "Mean expression difference: GPNMB+ TAM minus GPNMB- TAM",
     y = NULL
   )
 

@@ -368,7 +368,7 @@ if (file.exists(f_step01_tam)) {
     geom_col(width = 0.72, fill = "#2A9D8F") +
     labs(
       title = "GPNMB-positive TAM phenotype in GSE184880",
-      x = "Mean expression difference: GPNMB+ TAM minus GPNMB鈭?TAM",
+      x = "Mean expression difference: GPNMB+ TAM minus GPNMB- TAM",
       y = NULL
     )
 
