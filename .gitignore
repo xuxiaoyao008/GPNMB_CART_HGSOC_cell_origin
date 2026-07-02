@@ -1,0 +1,27 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.Rout
+*.Rout.save
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local data and large generated objects
+01_raw_data/
+02_processed_data/
+03_external_data/
+data/
+tmp/
+logs/
+*.h5
+*.h5ad
+*.rds
+*.rda
+*.tar
+*.tar.gz
+*.zip
+*.gz

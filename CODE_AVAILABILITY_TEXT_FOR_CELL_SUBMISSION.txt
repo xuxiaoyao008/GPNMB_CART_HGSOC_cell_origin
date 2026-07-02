@@ -1,0 +1,3 @@
+All original R analysis code is available at: https://github.com/xuxiaoyao008/GPNMB_CART_HGSOC_cell_origin
+
+The repository includes scripts for GSE184880 single-cell reanalysis, CNV-like epithelial refinement, GSE118828 validation, GSE211956 spatial validation, and Figure 1 generation. Reviewers can access and download all files freely without login, password, or provision of personal information. The README file provides package requirements and step-by-step running instructions.

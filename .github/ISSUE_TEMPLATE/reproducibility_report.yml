@@ -1,0 +1,33 @@
+name: Reproducibility report
+description: Report whether a script reproduces expected outputs.
+title: "[Reproducibility]: "
+labels: ["reproducibility"]
+body:
+  - type: textarea
+    id: result
+    attributes:
+      label: Result
+      description: Which outputs were reproduced, and which differed?
+    validations:
+      required: true
+  - type: input
+    id: accession
+    attributes:
+      label: Dataset accession
+      placeholder: "GSE184880, GSE118828, or GSE211956"
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Software versions
+      description: R version and package versions.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything else that helps reproduce your run.
+    validations:
+      required: false

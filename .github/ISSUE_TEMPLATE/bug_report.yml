@@ -1,0 +1,43 @@
+name: Bug report
+description: Report an error in a script or workflow.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What went wrong?
+    validations:
+      required: true
+  - type: input
+    id: script
+    attributes:
+      label: Script
+      description: Which script and step were you running?
+      placeholder: "00_scripts/Step02A_..."
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: R version, operating system, and relevant package versions.
+      placeholder: "R 4.x; Windows/macOS/Linux; Seurat version ..."
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message or output
+      description: Paste the relevant error message or unexpected output.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: data-layout
+    attributes:
+      label: Public data layout
+      description: Describe your local layout for downloaded GEO files. Do not include private or patient-identifiable data.
+    validations:
+      required: false

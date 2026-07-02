@@ -1,0 +1,26 @@
+name: R syntax check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  parse-r-scripts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up R
+        uses: r-lib/actions/setup-r@v2
+
+      - name: Parse R scripts
+        shell: Rscript {0}
+        run: |
+          files <- list.files("00_scripts", pattern = "\\.R$", full.names = TRUE)
+          stopifnot(length(files) > 0)
+          for (file in files) {
+            message("Parsing ", file)
+            parse(file)
+          }

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using these metadata and cite the original public GEO datasets."
+title: "GPNMB CAR T HGSOC Cell-of-Origin Reanalysis"
+authors:
+  - name: "xuxiaoyao008"
+repository-code: "https://github.com/xuxiaoyao008/GPNMB_CART_HGSOC_cell_origin"
+date-released: "2026-06-30"
+license: "MIT"
+keywords:
+  - "GPNMB"
+  - "CAR T"
+  - "high-grade serous ovarian cancer"
+  - "single-cell RNA-seq"
+  - "spatial transcriptomics"
+  - "reproducible research"

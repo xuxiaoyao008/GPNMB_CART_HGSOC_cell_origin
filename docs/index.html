@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>GPNMB CAR T HGSOC cell-of-origin reanalysis</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; line-height: 1.55; max-width: 920px; margin: 40px auto; padding: 0 20px; color: #222; }
+    h1 { font-size: 28px; }
+    h2 { margin-top: 28px; }
+    code, pre { background: #f5f5f5; padding: 2px 4px; border-radius: 4px; }
+    pre { padding: 12px; overflow-x: auto; }
+    .box { border-left: 4px solid #249C8C; padding: 10px 14px; background: #f8fbfa; }
+  </style>
+</head>
+<body>
+  <h1>GPNMB CAR T HGSOC cell-of-origin reanalysis</h1>
+  <div class="box">
+    <strong>Manuscript:</strong> Cell-of-origin resolution refines GPNMB CAR T target prioritization in high-grade serous ovarian cancer
+  </div>
+
+  <h2>Overview</h2>
+  <p>This repository provides original R scripts for public dataset reanalysis and final figure generation. The study evaluates whether GPNMB expression in HGSOC is malignant epithelial-cell restricted or frequently carried by tumor-microenvironment compartments.</p>
+
+  <h2>Public datasets</h2>
+  <ul>
+    <li>GSE184880: HGSOC single-cell RNA-seq discovery cohort.</li>
+    <li>GSE118828: independent ovarian cancer single-cell RNA-seq validation cohort.</li>
+    <li>GSE211956: HGSOC spatial transcriptomics validation cohort.</li>
+  </ul>
+
+  <h2>Key scripts</h2>
+  <pre>00_scripts/
+  Step01E_CONTINUE_Seurat5_multilayer_safe_GPNMB_cell_origin.R
+  Step02A_GPNMB_CART_GSE184880_CNVlike_malignant_epithelial_refinement.R
+  Step02B_GPNMB_CART_CNVlike_threshold_sensitivity_analysis.R
+  Step03A_GPNMB_CART_GSE118828_external_validation.R
+  Step05A_GPNMB_CART_GSE211956_spatial_validation.R
+  Step06E_GPNMB_CART_Figure1_compact_no_ytitle_v3.R</pre>
+
+  <h2>Reproduction</h2>
+  <p>Download the public GEO datasets, set the project root in the scripts, install the required R packages, and run the scripts sequentially by step number.</p>
+
+  <h2>Code availability</h2>
+  <p>All original R analysis code is provided in this repository for review access.</p>
+</body>
+</html>
